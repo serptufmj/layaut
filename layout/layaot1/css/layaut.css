@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 150px;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+}
+
+header {
+    grid-column: 1 / 4;
+    background: #ccc;
+    padding: 20px;
+    text-align: center;
+}
+
+.left {
+    background: #eee;
+    padding: 10px;
+}
+
+.left div {
+    background: #ddd;
+    margin-bottom: 10px;
+    padding: 20px;
+}
+
+main {
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.right {
+    background: #ddd;
+    padding: 20px;
+}
+
+footer {
+    grid-column: 1 / 4;
+    background: #ccc;
+    padding: 20px;
+    text-align: center;
+}
